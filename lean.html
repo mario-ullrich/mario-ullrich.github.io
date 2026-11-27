@@ -49,6 +49,7 @@
       <li><a href="#discretization" data-i18n="lean.toc.disc">Norm discretization</a></li>
       <li><a href="#contmeasurements" data-i18n="lean.toc.cont">Adaptive continuous measurements</a></li>
       <li><a href="#functionspaces" data-i18n="lean.toc.fs">Characterizations of function spaces</a></li>
+      <li><a href="#tauceti" data-i18n="lean.toc.tc">Tau Ceti roadmaps</a></li>
     </ul>
   </div>
 </header>
@@ -128,6 +129,21 @@
     </div>
 </div></section>
 
+<section class="project" id="tauceti"><div class="wrap">
+<div class="reveal">
+      <div class="feature">
+        <h3 data-i18n="lean.tc.h">Tau Ceti roadmaps</h3>
+        <p data-i18n="lean.tc.p"><a href="https://github.com/TauCetiProject/TauCeti">Tau Ceti</a> is a Lean library built on Mathlib. AI agents write its code; people write and review the <a href="https://github.com/TauCetiProject/TauCetiRoadmap">roadmaps</a> that specify what to build. I am one of the roadmap reviewers. My contributions:</p>
+        <ul class="bullets" data-i18n="lean.tc.list">
+          <li><a href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SNumbers">s-Numbers and entropy numbers of operators between Banach spaces</a></li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/3202">Approximation spaces and real interpolation of quasi-normed groups</a> (under review)</li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiRoadmap/pull/3203">Moduli of smoothness, classical approximation and Besov spaces</a> (under review)</li>
+          <li><a href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory#b7-local-theory-and-euclidean-sections">Banach space theory, Part B7</a>: extended to complex scalars, with the projection theorem of Garling–Gordon</li>
+        </ul>
+      </div>
+    </div>
+</div></section>
+
 </main>
 
 <footer>
@@ -152,6 +168,7 @@
     "lean.toc.disc":"Diskretisierung von Normen",
     "lean.toc.cont":"Adaptive stetige Messungen",
     "lean.toc.fs":"Charakterisierungen von Funktionenräumen",
+    "lean.toc.tc":"Roadmaps für Tau Ceti",
     "lean.about.h":"Was ist Lean?",
     "lean.lead1":"Eine Formalisierung formuliert Definitionen und Sätze in der abhängigen Typentheorie von <a href=\"https://lean-lang.org/\">Lean 4</a> und gibt ihre Beweise als Terme dieser Theorie an. Ob ein solcher Term ein Beweis ist, entscheidet ein kleiner Kern, der jeden Schritt nachrechnet, und die Axiome, auf die sich ein fertiger Beweis stützt, lassen sich genau angeben. <a href=\"https://leanprover-community.github.io/\">Mathlib</a>, die Bibliothek der Lean-Gemeinschaft, liefert die Grundlagen aus Analysis, linearer Algebra und Topologie und wird laufend erweitert.",
     "lean.lead2":"Die Projekte liegen auf <a href=\"https://github.com/mario-ullrich\">GitHub</a>. Zu jedem gehört ein <strong>Blueprint</strong>, eine lesbare Darstellung der Mathematik mit Verweisen in den Lean-Code, und ein <strong>Abhängigkeitsgraph</strong>, der zeigt, welche Ergebnisse auf welchen beruhen.",
@@ -171,6 +188,9 @@
     "lean.fs.h":"Charakterisierungen von Funktionenräumen",
     "lean.fs.links":"<a href=\"https://mario-ullrich.github.io/Lean-FunctionSpaces/\">Blueprint</a> (als <a href=\"https://mario-ullrich.github.io/Lean-FunctionSpaces/blueprint.pdf\">PDF</a>)<span class=\"sep\">&#183;</span><a href=\"https://mario-ullrich.github.io/Lean-FunctionSpaces/dep_graph_document.html\">Abhängigkeitsgraph</a><span class=\"sep\">&#183;</span><span class=\"meta\">rund 136.000 Zeilen, Lean 4.36.0</span>",
     "lean.fs.p1":"Besov-, Triebel–Lizorkin-, Sobolev- und Bessel-Potentialräume mit ihren klassischen Beschreibungen (Differenzen, Littlewood–Paley-Blöcke, lokale Mittel, Atome, Wavelet-Koeffizienten, beste Approximation) und die Sätze, dass diese denselben Raum beschreiben, auf \\(\\mathbb{R}^d\\), dem Torus, Intervallen und Würfeln, Lipschitz-Gebieten und kompakten Mannigfaltigkeiten. Wo immer möglich, wird ein Raum mit einem Approximationsraum identifiziert, also mit den Funktionen, deren Fehler der besten Approximation durch ein festes Schema mit einer gegebenen Rate fällt; das macht Interpolation, Einbettungen und Zerlegungen verfügbar, auch für \\(0&lt;p&lt;1\\).",
+    "lean.tc.h":"Roadmaps für Tau Ceti",
+    "lean.tc.p":"<a href=\"https://github.com/TauCetiProject/TauCeti\">Tau Ceti</a> ist eine Lean-Bibliothek, die auf Mathlib aufbaut. Ihren Code schreiben KI-Agenten; Menschen schreiben und begutachten die <a href=\"https://github.com/TauCetiProject/TauCetiRoadmap\">Roadmaps</a>, die festlegen, was gebaut wird. Ich bin einer der Gutachter der Roadmaps. Meine Beiträge:",
+    "lean.tc.list":"<li><a href=\"https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SNumbers\">s-Zahlen und Entropiezahlen von Operatoren zwischen Banachräumen</a></li><li><a href=\"https://github.com/TauCetiProject/TauCetiRoadmap/pull/3202\">Approximationsräume und reelle Interpolation quasinormierter Gruppen</a> (in Begutachtung)</li><li><a href=\"https://github.com/TauCetiProject/TauCetiRoadmap/pull/3203\">Glattheitsmoduln, klassische Approximation und Besov-Räume</a> (in Begutachtung)</li><li><a href=\"https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/BanachSpaceTheory#b7-local-theory-and-euclidean-sections\">Banachraumtheorie, Teil B7</a>: Erweiterung auf komplexe Skalare, mit dem Projektionssatz von Garling–Gordon</li>",
     "lean.graph.cap":"Abhängigkeitsgraph",
     "lean.reg.kicker":"Bei Palomar registriert",
     "lean.maxdiff.h":"Der Satz über die maximale Differenz für s-Zahlen",
