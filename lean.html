@@ -48,6 +48,7 @@
       <li><a href="#snumbers" data-i18n="lean.toc.snum">s-Numbers of operators</a></li>
       <li><a href="#discretization" data-i18n="lean.toc.disc">Norm discretization</a></li>
       <li><a href="#contmeasurements" data-i18n="lean.toc.cont">Adaptive continuous measurements</a></li>
+      <li><a href="#functionspaces" data-i18n="lean.toc.fs">Characterizations of function spaces</a></li>
     </ul>
   </div>
 </header>
@@ -117,6 +118,16 @@
     </div>
 </div></section>
 
+<section class="project" id="functionspaces"><div class="wrap">
+<div class="reveal">
+      <div class="feature">
+        <h3><span data-i18n="lean.fs.h">Characterizations of function spaces</span> <a class="repo" href="https://github.com/mario-ullrich/Lean-FunctionSpaces">(Lean-FunctionSpaces)</a></h3>
+        <p class="proj-links" data-i18n="lean.fs.links"><a href="https://mario-ullrich.github.io/Lean-FunctionSpaces/">Blueprint</a> (as <a href="https://mario-ullrich.github.io/Lean-FunctionSpaces/blueprint.pdf">pdf</a>)<span class="sep">&#183;</span><a href="https://mario-ullrich.github.io/Lean-FunctionSpaces/dep_graph_document.html">Dependency graph</a><span class="sep">&#183;</span><span class="meta">about 136,000 lines, Lean 4.36.0</span></p>
+        <p data-i18n="lean.fs.p1">Besov, Triebel–Lizorkin, Sobolev and Bessel potential spaces with their classical descriptions (finite differences, Littlewood–Paley blocks, local means, atoms, wavelet coefficients, best approximation), and the theorems that these describe the same space, on \(\mathbb{R}^d\), the torus, intervals and cubes, Lipschitz domains and compact manifolds. Wherever possible a space is identified with an approximation space, the functions whose error of best approximation by a fixed scheme decays at a given rate; this makes interpolation, embeddings and decompositions available, also for \(0&lt;p&lt;1\).</p>
+      </div>
+    </div>
+</div></section>
+
 </main>
 
 <footer>
@@ -140,6 +151,7 @@
     "lean.toc.snum":"s-Zahlen von Operatoren",
     "lean.toc.disc":"Diskretisierung von Normen",
     "lean.toc.cont":"Adaptive stetige Messungen",
+    "lean.toc.fs":"Charakterisierungen von Funktionenräumen",
     "lean.about.h":"Was ist Lean?",
     "lean.lead1":"Eine Formalisierung formuliert Definitionen und Sätze in der abhängigen Typentheorie von <a href=\"https://lean-lang.org/\">Lean 4</a> und gibt ihre Beweise als Terme dieser Theorie an. Ob ein solcher Term ein Beweis ist, entscheidet ein kleiner Kern, der jeden Schritt nachrechnet, und die Axiome, auf die sich ein fertiger Beweis stützt, lassen sich genau angeben. <a href=\"https://leanprover-community.github.io/\">Mathlib</a>, die Bibliothek der Lean-Gemeinschaft, liefert die Grundlagen aus Analysis, linearer Algebra und Topologie und wird laufend erweitert.",
     "lean.lead2":"Die Projekte liegen auf <a href=\"https://github.com/mario-ullrich\">GitHub</a>. Zu jedem gehört ein <strong>Blueprint</strong>, eine lesbare Darstellung der Mathematik mit Verweisen in den Lean-Code, und ein <strong>Abhängigkeitsgraph</strong>, der zeigt, welche Ergebnisse auf welchen beruhen.",
@@ -156,6 +168,9 @@
     "lean.cont.links":"<a href=\"https://mario-ullrich.github.io/Lean-ContMeasurements/\">Blueprint</a> (als <a href=\"https://mario-ullrich.github.io/Lean-ContMeasurements/blueprint.pdf\">PDF</a>)<span class=\"sep\">&#183;</span><a href=\"https://mario-ullrich.github.io/Lean-ContMeasurements/graph/flow.html\">Abhängigkeitsgraph</a><span class=\"sep\">&#183;</span><span class=\"meta\">rund 5.300 Zeilen, Lean 4.36.0</span>",
     "lean.cont.p1":"Wie viele reelle Zahlen muss man berechnen, um einen Vektor des \\(\\mathbb{R}^d\\) bis auf einen vorgegebenen Fehler zu bestimmen, wenn jede stetig vom Vektor abhängt und nach den bisherigen Werten gewählt werden darf? \\(\\lceil\\log_2 d\\rceil+1\\) solcher Messungen genügen für jede Genauigkeit (mit Krieg und Novak, <a href=\"https://doi.org/10.1090/proc/17901\">Proc. AMS</a>), und \\(\\lceil\\log_2(d+1)\\rceil\\) sind nötig (<a href=\"https://arxiv.org/abs/2610.33781\">arXiv</a>). Die Anzahl ist damit bis auf eins bekannt, und genau, wenn \\(d\\) eine Zweierpotenz ist.",
     "lean.cont.p2":"Die untere Schranke beruht auf dem Satz von Borsuk–Ulam, den Mathlib noch nicht enthält; das Projekt beweist ihn kombinatorisch, über das Lemma von Tucker auf der Kuhn-Triangulierung des Würfels.",
+    "lean.fs.h":"Charakterisierungen von Funktionenräumen",
+    "lean.fs.links":"<a href=\"https://mario-ullrich.github.io/Lean-FunctionSpaces/\">Blueprint</a> (als <a href=\"https://mario-ullrich.github.io/Lean-FunctionSpaces/blueprint.pdf\">PDF</a>)<span class=\"sep\">&#183;</span><a href=\"https://mario-ullrich.github.io/Lean-FunctionSpaces/dep_graph_document.html\">Abhängigkeitsgraph</a><span class=\"sep\">&#183;</span><span class=\"meta\">rund 136.000 Zeilen, Lean 4.36.0</span>",
+    "lean.fs.p1":"Besov-, Triebel–Lizorkin-, Sobolev- und Bessel-Potentialräume mit ihren klassischen Beschreibungen (Differenzen, Littlewood–Paley-Blöcke, lokale Mittel, Atome, Wavelet-Koeffizienten, beste Approximation) und die Sätze, dass diese denselben Raum beschreiben, auf \\(\\mathbb{R}^d\\), dem Torus, Intervallen und Würfeln, Lipschitz-Gebieten und kompakten Mannigfaltigkeiten. Wo immer möglich, wird ein Raum mit einem Approximationsraum identifiziert, also mit den Funktionen, deren Fehler der besten Approximation durch ein festes Schema mit einer gegebenen Rate fällt; das macht Interpolation, Einbettungen und Zerlegungen verfügbar, auch für \\(0&lt;p&lt;1\\).",
     "lean.graph.cap":"Abhängigkeitsgraph",
     "lean.reg.kicker":"Bei Palomar registriert",
     "lean.maxdiff.h":"Der Satz über die maximale Differenz für s-Zahlen",
