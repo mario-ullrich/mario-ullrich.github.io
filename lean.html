@@ -118,6 +118,14 @@
         <a class="depgraph" href="https://mario-ullrich.github.io/Lean-ContMeasurements/graph/flow.html" data-dot="https://mario-ullrich.github.io/Lean-ContMeasurements/dep_graph_document_old.html" hidden><span class="depgraph-pic" aria-hidden="true"></span><span class="depgraph-cap" data-i18n="lean.graph.cap">Dependency graph</span></a>
         <p data-i18n="lean.cont.p1">How many real numbers must one compute to recover a vector of \(\mathbb{R}^d\) up to a given error, when each is a continuous function of the vector and may be chosen after the previous values are seen? \(\lceil\log_2 d\rceil+1\) such measurements suffice for every accuracy (with Krieg and Novak, <a href="https://doi.org/10.1090/proc/17901">Proc. AMS</a>), and \(\lceil\log_2(d+1)\rceil\) are necessary (<a href="https://arxiv.org/abs/2610.33781">arXiv</a>). The count is thus known up to one, and exactly when \(d\) is a power of two.</p>
         <p data-i18n="lean.cont.p2">The lower bound rests on the Borsuk–Ulam theorem, which Mathlib does not yet carry; the project proves it combinatorially, through Tucker&#39;s lemma on the Kuhn triangulation of the cube.</p>
+        <div class="registry">
+          <p class="kicker" data-i18n="lean.reg.kicker">Registered in Palomar</p>
+          <div class="entry">
+            <div class="entry-head"><span class="entry-title" data-i18n="lean.adapt.h">A Borsuk–Ulam theorem for adaptive continuous measurements</span> <a class="entry-id" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000012&amp;version=1">PALOMAR-2026-11-27-000012</a></div>
+            <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-ContMeasurements/blob/4905ab37892a2488a4d11b0a803a445778d9d9db/ContMeasurements/LowerBound.lean#L167"><code>ContMeasurements.exists_norm_eq_and_info_eq_info_neg</code></a><span class="f">\(2^n\le d\ \Longrightarrow\ \exists\,\|x\|=R:\ N_n(x)=N_n(-x)\)</span></div>
+            <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-ContMeasurements/blob/4905ab37892a2488a4d11b0a803a445778d9d9db/ContMeasurements/UpperBound.lean#L156"><code>ContMeasurements.exists_recovery_scheme</code></a><span class="f">\(d\le 2^k\ \Longrightarrow\ \forall x:\ \|x-\varphi(N_{k+1}(x))\|\le\varepsilon\)</span></div>
+          </div>
+        </div>
       </div>
     </div>
 </div></section>
@@ -197,6 +205,7 @@
     "lean.reg.kicker":"Bei Palomar registriert",
     "lean.maxdiff.h":"Der Satz über die maximale Differenz für s-Zahlen",
     "lean.bss.h":"Der Sparsification-Satz von Batson, Spielman und Srivastava",
+    "lean.adapt.h":"Ein Borsuk–Ulam-Satz für adaptive stetige Messungen",
     "footer.uni":"Johannes Kepler Universität Linz",
     "footer.upd":"Zuletzt aktualisiert November 2026"
   };

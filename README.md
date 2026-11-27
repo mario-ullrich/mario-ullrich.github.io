@@ -124,7 +124,8 @@ published alongside the pages.
   (`span.entry-title`, its own key such as `lean.maxdiff.h` or `lean.bss.h`) and the
   bare id as a small link `a.entry-id` to the permalink
   `https://palomar-registry.org/entry?id=<ID>&version=<N>`, followed by one
-  `div.stmt` per advertised theorem: its Lean name in `code`, linking to the
+  `div.stmt` for each of its main advertised theorems (for ContMeasurements the
+  first two of four): its Lean name in `code`, linking to the
   declaration in the repository at the commit the registry verified
   (`blob/<commit>/<file>#L<line>`), then the formula in `span.f`. Only the kicker and
   the titles are translated. On phones each formula moves under its Lean name and
