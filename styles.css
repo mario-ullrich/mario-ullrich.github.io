@@ -247,6 +247,9 @@
    .p-lean .depgraph:hover{text-decoration:none;color:var(--accent);}
    .p-lean .depgraph-pic{display:block;aspect-ratio:3/2;padding:8px;background:#fff;border:1px solid var(--line);border-radius:8px;transition:border-color .2s ease;}
    .p-lean .depgraph:hover .depgraph-pic{border-color:var(--accent);}
+   /* a graph drawn left to right with many results per rank is taller than wide */
+   .p-lean .depgraph.tall{width:24%;}
+   .p-lean .depgraph.tall .depgraph-pic{aspect-ratio:3/4;}
    .p-lean .depgraph-pic svg{display:block;width:100%;height:100%;opacity:0;transition:opacity .5s ease;}
    .p-lean .depgraph.ready .depgraph-pic svg{opacity:1;}
    .p-lean .depgraph-pic text{display:none;}
@@ -259,6 +262,7 @@
       at about the size it has beside the text */
    @media(max-width:700px){
      .p-lean .depgraph{float:none;display:block;width:100%;max-width:260px;margin:12px 0 14px;}
+     .p-lean .depgraph.tall{width:100%;max-width:190px;}
    }
    /* the Palomar entries of a project sit at the foot of its block, set off by a rule:
       one kicker, then one compact entry per registered result */
