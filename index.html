@@ -90,7 +90,10 @@
 <section id="news"><div class="wrap">
     <div class="block reveal">
       <div class="sec-head"><span class="sec-num"></span><h2 data-i18n="news.h">News</h2><span class="sec-rule"></span></div>
-      <ul class="course-list news">
+      <ul class="course-list news" id="news-list" data-shown="5">
+        <li><span class="term">2026</span><span>Now public: a <a href="lean.html#functionspaces">Lean 4 formalization</a> of Besov, Triebel–Lizorkin and Sobolev spaces with their classical characterizations, about 136,000 lines (<a href="https://mario-ullrich.github.io/Lean-FunctionSpaces/">blueprint</a>, <a href="https://github.com/mario-ullrich/Lean-FunctionSpaces">GitHub</a>).</span></li>
+        <li><span class="term">2026</span><span>A <a href="lean.html#contmeasurements">Borsuk–Ulam theorem for adaptive continuous measurements</a> is now formalized in Lean 4 and registered in <a href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000012&amp;version=1"><em>Palomar</em></a>.</span></li>
+        <li><span class="term">2026</span><span>The AI agents of <em>Tau Ceti</em> have <a href="https://taucetiproject.github.io/TauCeti/docs/TauCeti/Analysis/Normed/Operator/SNumbers/Basic.html">formalized</a> large parts of my <a href="https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SNumbers">s-number roadmap</a>, including the maximal difference theorem.</span></li>
         <li><span class="term">2026</span><a href="https://www.fwf.ac.at/en/research-radar/10.55776/PAT3265626" target="_blank" rel="noopener">New FWF project <em>Optimal Sampling: Theory and Implementation</em> (2026–2029).</a></li>
         <li><span class="term">2026</span><a href="https://doi.org/10.1090/proc/17901" target="_blank" rel="noopener">New article in the <em>Proceedings of the AMS</em> on adaptive continuous measurements, joint with D. Krieg and E. Novak.</a></li>
         <li><span class="term">2026</span><a href="https://arxiv.org/abs/2610.33781" target="_blank" rel="noopener">New preprint: a Borsuk–Ulam theorem for adaptive continuous measurements.</a></li>
@@ -105,6 +108,7 @@
         <li><span class="term">2026</span><a href="https://www.jku.at/en/degree-programs/types-of-degree-programs/bachelors-and-diploma-degree-programs/ba-quantum-science-and-technology/" target="_blank" rel="noopener">Building the new lecture series <em>Mathematics for Quantum Science 1–3</em> (from WS 2026).</a></li>
         <li><span class="term">2025</span><a href="https://www.jmlr.org/editorial-board.html" target="_blank" rel="noopener">Joined the editorial board of the <em>Journal of Machine Learning Research</em>.</a></li>
       </ul>
+      <button type="button" class="btn news-more" aria-controls="news-list" aria-expanded="false" hidden><span class="when-closed" data-i18n="news.more">Show more</span><span class="when-open" data-i18n="news.less">Show less</span></button>
     </div>
   </div></section>
 
@@ -192,7 +196,9 @@
     "contact.country":"Österreich",
     "footer.uni":"Johannes Kepler Universität Linz",
     "footer.upd":"Zuletzt aktualisiert November 2026",
-    "news.h":"Neuigkeiten"
+    "news.h":"Neuigkeiten",
+    "news.more":"Mehr anzeigen",
+    "news.less":"Weniger anzeigen"
   };
 </script>
 <script src="site.js"></script>

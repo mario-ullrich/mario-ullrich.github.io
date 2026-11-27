@@ -143,6 +143,20 @@
     links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');});});
   }
 
+  /* news list: show the first data-shown entries, the rest behind a toggle button */
+  var news=document.querySelector('.course-list.news'),more=document.querySelector('.news-more');
+  if(news&&more){
+    var shown=parseInt(news.getAttribute('data-shown'),10)||5,items=news.children;
+    if(items.length>shown){
+      for(var i=shown;i<items.length;i++)items[i].classList.add('news-extra');
+      news.classList.add('collapsed');more.hidden=false;
+      more.addEventListener('click',function(){
+        var open=!news.classList.toggle('collapsed');
+        more.setAttribute('aria-expanded',open?'true':'false');
+      });
+    }
+  }
+
   var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0,rootMargin:'0px 0px -6% 0px'});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
