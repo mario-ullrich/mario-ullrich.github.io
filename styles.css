@@ -263,6 +263,13 @@
    @media(max-width:700px){
      .p-lean .depgraph{float:none;display:block;width:100%;max-width:260px;margin:12px 0 14px;}
      .p-lean .depgraph.tall{width:100%;max-width:190px;}
+     /* a picture placed first in its block, to stand at the top beside the title on
+        wide screens, still comes after the title and the links here */
+     .p-lean .project .feature{display:flex;flex-direction:column;}
+     .p-lean .project .feature > *{order:4;}
+     .p-lean .project .feature > h3{order:1;}
+     .p-lean .project .feature > .proj-links{order:2;}
+     .p-lean .project .feature > .depgraph{order:3;}
    }
    /* the Palomar entries of a project sit at the foot of its block, set off by a rule:
       one kicker, then one compact entry per registered result */
