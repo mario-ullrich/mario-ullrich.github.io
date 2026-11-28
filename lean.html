@@ -105,6 +105,16 @@
             <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/209d4bf72bec56fa7b181a24dacb8570b10a6986/Discretization/BSS.lean#L55"><code>Discretization.bss</code></a><span class="f">\((1-\sqrt{(m-1)/n})^2 I \preceq \sum_i w_i\,a(x_i)a(x_i)^* \preceq (1+\sqrt{(m-1)/n})^2 I\)</span></div>
             <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/209d4bf72bec56fa7b181a24dacb8570b10a6986/Discretization/BSS.lean#L115"><code>Discretization.bss_of_sum_eq_one</code></a><span class="f">\((1-\sqrt{(m-1)/n})^2 I \preceq \sum_k s_k\,v_k v_k^* \preceq (1+\sqrt{(m-1)/n})^2 I\)</span></div>
           </div>
+          <div class="entry">
+            <div class="entry-head"><span class="entry-title" data-i18n="lean.kw.h">The Kiefer–Wolfowitz theorem</span> <a class="entry-id" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000081&amp;version=1">PALOMAR-2026-11-27-000081</a></div>
+            <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/e94ba1d25c20297bdfc8b59f26ae03f434ad18ef/Discretization/KieferWolfowitz/PointCount.lean#L40"><code>Discretization.KieferWolfowitz.exists_optimal_design_card_le</code></a><span class="f">\(|f(y)|^2 \le (m+\varepsilon) \sum_{k \le m^2+1} w_k\,|f(x_k)|^2\)</span></div>
+            <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/e94ba1d25c20297bdfc8b59f26ae03f434ad18ef/Discretization/KieferWolfowitz/PointCount.lean#L55"><code>Discretization.KieferWolfowitz.exists_optimal_design_of_compact_card_le</code></a><span class="f">\(|f(y)|^2 \le m \sum_{k \le m^2+1} w_k\,|f(x_k)|^2\)</span></div>
+          </div>
+          <div class="entry">
+            <div class="entry-head"><span class="entry-title" data-i18n="lean.onesided.h">One-sided discretization of \(L_p\) norms with equal weights</span> <a class="entry-id" href="https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000087&amp;version=1">PALOMAR-2026-11-27-000087</a></div>
+            <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/e94ba1d25c20297bdfc8b59f26ae03f434ad18ef/Discretization/OneSidedDiscretization.lean#L178"><code>Discretization.exists_one_sided_discretization</code></a><span class="f">\((1-\sqrt{(m-1)/n})^2 \int |f|^2\,d\mu \le \frac{1}{n} \sum_i |f(x_i)|^2\)</span></div>
+            <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/e94ba1d25c20297bdfc8b59f26ae03f434ad18ef/Discretization/LpDiscretization.lean#L344"><code>Discretization.exists_lp_discretization</code></a><span class="f">\(\kappa\,\|f\|_p \le m^{1/2-1/p} \bigl(\frac{2}{n} \sum_i |f(x_i)|^2\bigr)^{1/2}\)</span></div>
+          </div>
         </div>
       </div>
     </div>
@@ -205,6 +215,8 @@
     "lean.reg.kicker":"Bei Palomar registriert",
     "lean.maxdiff.h":"Der Satz über die maximale Differenz für s-Zahlen",
     "lean.bss.h":"Der Sparsification-Satz von Batson, Spielman und Srivastava",
+    "lean.kw.h":"Der Satz von Kiefer–Wolfowitz",
+    "lean.onesided.h":"Einseitige Diskretisierung von \\(L_p\\)-Normen mit gleichen Gewichten",
     "lean.adapt.h":"Ein Borsuk–Ulam-Satz für adaptive stetige Messungen",
     "footer.uni":"Johannes Kepler Universität Linz",
     "footer.upd":"Zuletzt aktualisiert November 2026"
