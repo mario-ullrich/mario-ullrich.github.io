@@ -282,6 +282,12 @@
    .p-lean .registry{clear:both;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);}
    .p-lean .registry .kicker{font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 6px;}
    .p-lean .entry + .entry{margin-top:12px;}
+   /* a registry with several entries shows the first, the rest behind a small toggle button */
+   .p-lean .registry.collapsed .entry-extra{display:none;}
+   .p-lean .reg-more{display:flex;width:fit-content;margin:12px auto 0;padding:4px 14px;font-size:.8rem;border-radius:4px;cursor:pointer;font-family:inherit;}
+   .p-lean .reg-more:hover{background:var(--accent);color:#fff;}
+   .p-lean .reg-more[hidden]{display:none;}
+   .p-lean .reg-more[aria-expanded="false"] .when-open,.p-lean .reg-more[aria-expanded="true"] .when-closed{display:none;}
    /* the head line of an entry: the title of the theorem, then its registry id as a small link */
    .p-lean .entry-head{font-size:.98rem;color:var(--ink);margin:0 0 4px;}
    .p-lean .entry-title{font-weight:600;}

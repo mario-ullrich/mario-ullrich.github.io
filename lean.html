@@ -98,7 +98,7 @@
         <a class="depgraph" href="https://mario-ullrich.github.io/Lean-Discretization/dep_graph_document.html" hidden><span class="depgraph-pic" aria-hidden="true"></span><span class="depgraph-cap" data-i18n="lean.graph.cap">Dependency graph</span></a>
         <p data-i18n="lean.disc.p1">Two theorems that replace a norm by finitely many point evaluations. The first is the generalized sparsification theorem of Batson, Spielman and Srivastava from a joint paper with Chkifa, Dolbeault and Krieg: for an \(m\)-dimensional space of square-integrable functions and every \(n\ge m\) there are \(n\) points and positive weights such that \(\sum_i w_i\,|f(x_i)|^2\) stays within the factors \((1\mp\sqrt{(m-1)/n})^2\) of \(\int|f|^2\,d\mu\) for every \(f\) in the space, with no side condition. In the generalized form the upper bound refers to a second family, which may be countably infinite, and depends on its effective dimension rather than its size; this is what makes the theorem applicable to reproducing kernel Hilbert spaces.</p>
         <p data-i18n="lean.disc.p2">The second is the Kiefer–Wolfowitz theorem in the form used for sampling projections: on an \(m\)-dimensional space of bounded functions, a probability measure maximizing the determinant of the Gram matrix bounds the uniform norm by the \(L_2\) norm with the constant \(\sqrt{m+\varepsilon}\), and with \(\sqrt{m}\) on a compact domain. Both proofs are constructive. Among the building blocks Mathlib does not yet carry are Sherman–Morrison for rank-one updates, the matrix determinant lemma and the trace of an operator along a Hilbert basis.</p>
-        <div class="registry">
+        <div class="registry" id="discretization-registry">
           <p class="kicker" data-i18n="lean.reg.kicker">Registered in Palomar</p>
           <div class="entry">
             <div class="entry-head"><span class="entry-title" data-i18n="lean.bss.h">The sparsification theorem of Batson, Spielman and Srivastava</span> <a class="entry-id" href="https://palomar-registry.org/entry?id=PALOMAR-2026-10-14-000002&amp;version=1">PALOMAR-2026-10-14-000002</a></div>
@@ -125,6 +125,7 @@
             <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/e94ba1d25c20297bdfc8b59f26ae03f434ad18ef/Discretization/OneSidedDiscretization.lean#L178"><code>Discretization.exists_one_sided_discretization</code></a><span class="f">\((1-\sqrt{(m-1)/n})^2 \int |f|^2\,d\mu \le \frac{1}{n} \sum_i |f(x_i)|^2\)</span></div>
             <div class="stmt"><a href="https://github.com/mario-ullrich/Lean-Discretization/blob/e94ba1d25c20297bdfc8b59f26ae03f434ad18ef/Discretization/LpDiscretization.lean#L344"><code>Discretization.exists_lp_discretization</code></a><span class="f">\(\kappa\,\|f\|_p \le m^{1/2-1/p} \bigl(\frac{2}{n} \sum_i |f(x_i)|^2\bigr)^{1/2}\)</span></div>
           </div>
+          <button type="button" class="btn reg-more" aria-controls="discretization-registry" aria-expanded="false" hidden><span class="when-closed" data-i18n="lean.reg.more">Show more</span><span class="when-open" data-i18n="lean.reg.less">Show less</span></button>
         </div>
       </div>
     </div>
@@ -223,6 +224,8 @@
     "lean.tc.list":"<li><a href=\"https://taucetiproject.github.io/TauCeti/docs/TauCeti/Analysis/Normed/Operator/SNumbers/Basic.html\">s-Zahlen und Entropiezahlen von Operatoren zwischen Banachräumen</a> (<a href=\"https://github.com/TauCetiProject/TauCetiRoadmap/tree/main/TauCetiRoadmap/SNumbers\">Roadmap</a>)</li><li>Approximationsräume und reelle Interpolation quasinormierter Gruppen (<a href=\"https://github.com/TauCetiProject/TauCetiRoadmap/pull/3202\">Roadmap</a>)</li><li>Glattheitsmoduln, klassische Approximation und Besov-Räume (<a href=\"https://github.com/TauCetiProject/TauCetiRoadmap/pull/3203\">Roadmap</a>)</li>",
     "lean.graph.cap":"Abhängigkeitsgraph",
     "lean.reg.kicker":"Bei Palomar registriert",
+    "lean.reg.more":"Mehr anzeigen",
+    "lean.reg.less":"Weniger anzeigen",
     "lean.maxdiff.h":"Der Satz über die maximale Differenz für s-Zahlen",
     "lean.bss.h":"Der Sparsification-Satz von Batson, Spielman und Srivastava",
     "lean.kw.h":"Der Satz von Kiefer–Wolfowitz",

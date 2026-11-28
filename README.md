@@ -127,10 +127,13 @@ published alongside the pages.
   `div.stmt` for each of its main advertised theorems (for ContMeasurements the
   first two of four): its Lean name in `code`, linking to the
   declaration in the repository at the commit the registry verified
-  (`blob/<commit>/<file>#L<line>`), then the formula in `span.f`. Only the kicker and
-  the titles are translated. On phones each formula moves under its Lean name and
-  scrolls if it is wider than the card. A project without a registered result simply
-  has no `div.registry`. Take the values from the registry record rather than the
+  (`blob/<commit>/<file>#L<line>`), then the formula in `span.f`. Only the kicker, the
+  titles and the toggle button are translated. On phones each formula moves under its
+  Lean name and scrolls if it is wider than the card. A registry with several entries
+  ends in a `button.btn.reg-more` (keys `lean.reg.more` and `lean.reg.less`,
+  `aria-controls` the id of the `div.registry`); `site.js` then shows the first entry
+  and puts the others behind that button, and without JavaScript all entries stay
+  visible. A project without a registered result simply has no `div.registry`. Take the values from the registry record rather than the
   entry page, which is rendered by JavaScript and arrives empty:
   `https://data.palomar-registry.org/entries/<ID>-v<N>.json`; the line of a
   declaration at that commit comes from `git grep -n "theorem <name>" <commit>`.

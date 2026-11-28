@@ -157,6 +157,19 @@
     }
   }
 
+  /* Palomar entries on the Lean page: a registry with a .reg-more button shows its first
+     entry, the rest behind that button */
+  document.querySelectorAll('.registry').forEach(function(reg){
+    var btn=reg.querySelector('.reg-more'),entries=reg.querySelectorAll('.entry');
+    if(!btn||entries.length<2)return;
+    for(var i=1;i<entries.length;i++)entries[i].classList.add('entry-extra');
+    reg.classList.add('collapsed');btn.hidden=false;
+    btn.addEventListener('click',function(){
+      var open=!reg.classList.toggle('collapsed');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
   var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0,rootMargin:'0px 0px -6% 0px'});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
