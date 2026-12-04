@@ -216,8 +216,10 @@
    .p-pubs ol.pubs.desc-journals{counter-reset:pub 49;}
    .p-pubs ol.pubs.desc-theses{counter-reset:pub 4;}
    .p-pubs ol.pubs.desc-preprints li,.p-pubs ol.pubs.desc-journals li,.p-pubs ol.pubs.desc-theses li{counter-increment:pub -1;}
-   /* heading of the refereed list with the All / Selected switch on its right */
-   .p-pubs .pubs-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:20px;}
+   /* heading of the refereed list with the small All / Selected switch right after it */
+   .p-pubs .pubs-head{display:flex;flex-wrap:wrap;align-items:center;column-gap:14px;}
+   .p-pubs .seg-toggle{font-size:.64rem;}
+   .p-pubs .seg-toggle button{padding:2px 8px;}
    /* Selected view (class only-sel, set by site.js): the other entries leave the
       layout but keep counting, so each paper keeps its number from the full list */
    .p-pubs ol.pubs.only-sel{position:relative;}
