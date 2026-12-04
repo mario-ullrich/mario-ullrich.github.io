@@ -211,7 +211,7 @@
    .p-home .news-more[aria-expanded="false"] .when-open,.p-home .news-more[aria-expanded="true"] .when-closed{display:none;}
 
 /* publications.html */
-   .p-pubs ol.pubs.desc-preprints{counter-reset:pub 5;}
+   .p-pubs ol.pubs.desc-preprints{counter-reset:pub 6;}
    .p-pubs ol.pubs.desc-journals{counter-reset:pub 49;}
    .p-pubs ol.pubs.desc-theses{counter-reset:pub 4;}
    .p-pubs ol.pubs.desc-preprints li,.p-pubs ol.pubs.desc-journals li,.p-pubs ol.pubs.desc-theses li{counter-increment:pub -1;}
