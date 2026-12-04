@@ -157,6 +157,28 @@
     }
   }
 
+  /* publications page: the All / Selected switch of a list. data-target names the id
+     of the list; "Selected" sets the class only-sel on it, which hides every entry
+     without class sel. The switch stays hidden without JavaScript, and the full
+     list shows. */
+  document.querySelectorAll('.seg-toggle[data-target]').forEach(function(seg){
+    var list=document.getElementById(seg.getAttribute('data-target'));
+    if(!list)return;
+    var btns=seg.querySelectorAll('button[data-show]');
+    btns.forEach(function(b){
+      b.addEventListener('click',function(){
+        var sel=b.getAttribute('data-show')==='selected';
+        list.classList.toggle('only-sel',sel);
+        btns.forEach(function(o){
+          var on=o===b;
+          o.classList.toggle('active',on);
+          o.setAttribute('aria-pressed',on?'true':'false');
+        });
+      });
+    });
+    seg.hidden=false;
+  });
+
   /* Palomar entries on the Lean page: a registry with a .reg-more button shows its first
      entry, the rest behind that button */
   document.querySelectorAll('.registry').forEach(function(reg){

@@ -16,7 +16,8 @@ paths, so they must stay together in the same folder:
 - `index.html` — home (News + About + Contact, with an "At a glance" card)
 - `research.html` — research topics and most important results
 - `slides.html` — slides of selected talks
-- `publications.html` — selected publications, preprints, full list, theses
+- `publications.html` — preprints, refereed papers (with an All / Selected
+  switch), theses
 - `lean.html` — the Lean 4 / Mathlib formalization projects and their entries in
   the Palomar registry
 - `cv.html` — appointments, education, awards, grants & funding, talks
@@ -33,7 +34,8 @@ The design and the behaviour are shared, not copied:
   `p-press`, `p-contact`).
 - `site.js` — the language toggle, the fade-in observer, the e-mail
   assembly, the point-set background, the lazy MathJax loader, the visitor
-  counter and the dependency-graph pictures of the Lean page. Each page
+  counter, the All / Selected switch of the publications page and the
+  dependency-graph pictures of the Lean page. Each page
   defines its own `DE` translation table in a short inline script directly
   before loading it.
 
@@ -152,6 +154,14 @@ published alongside the pages.
   downwards (`counter-increment: pub -1`), so after adding or removing an entry
   the `counter-reset` value — in the CSS *and* in the inline `style` on the `<ol>`
   — must be the number of entries plus one.
+- **Selected publications.** In the list of refereed papers the selected ones
+  carry `class="sel"` on their `<li>`; marking or unmarking a paper is the whole
+  change. The switch `div.seg-toggle` next to the heading names the list in
+  `data-target` (its id, `journals`) and looks like the language switch. It is
+  `hidden` in the HTML and shown by `site.js`, which puts the class `only-sel`
+  on the list for "Selected"; without JavaScript the full list shows. The other
+  entries are then hidden without leaving the count, so each selected paper keeps
+  its number from the full list. Labels: `pubs.all`, `pubs.sel`.
 - **News.** The list on `index.html` uses `class="course-list news"`. The `news`
   variant only narrows the left column, which holds a year there, while the press
   page reuses plain `course-list` for its wider source labels.

@@ -29,9 +29,10 @@
   .nav-links a:hover{color:var(--accent);text-decoration:none;}
   .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:width .22s ease;}
   .nav-links a:hover::after,.nav-links a.active::after{width:100%;}
-  .lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:.74rem;font-weight:500;}
-  .lang-toggle button{background:none;border:none;padding:5px 12px;cursor:pointer;color:var(--muted);font:inherit;}
-  .lang-toggle button.active{background:var(--accent);color:#fff;}
+  .lang-toggle,.seg-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:.74rem;font-weight:500;}
+  .lang-toggle button,.seg-toggle button{background:none;border:none;padding:5px 12px;cursor:pointer;color:var(--muted);font:inherit;}
+  .lang-toggle button.active,.seg-toggle button.active{background:var(--accent);color:#fff;}
+  .seg-toggle[hidden]{display:none;}
   .nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:4px;padding:7px 11px;font-size:.82rem;color:var(--ink);cursor:pointer;}
 
   header.hero{position:relative;background:transparent;border-bottom:1px solid var(--line);}
@@ -215,6 +216,14 @@
    .p-pubs ol.pubs.desc-journals{counter-reset:pub 49;}
    .p-pubs ol.pubs.desc-theses{counter-reset:pub 4;}
    .p-pubs ol.pubs.desc-preprints li,.p-pubs ol.pubs.desc-journals li,.p-pubs ol.pubs.desc-theses li{counter-increment:pub -1;}
+   /* heading of the refereed list with the All / Selected switch on its right */
+   .p-pubs .pubs-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:20px;}
+   /* Selected view (class only-sel, set by site.js): the other entries leave the
+      layout but keep counting, so each paper keeps its number from the full list */
+   .p-pubs ol.pubs.only-sel{position:relative;}
+   .p-pubs ol.pubs.only-sel li:not(.sel){position:absolute;visibility:hidden;height:0;padding:0;border:0;overflow:hidden;}
+   .p-pubs ol.pubs.only-sel li.sel{border-top:none;}
+   .p-pubs ol.pubs.only-sel li.sel ~ li.sel{border-top:1px solid var(--line-soft);}
 
 /* cv.html */
    .p-cv #cv .cols{display:block;}
